@@ -40,4 +40,8 @@ public class TrackingEntity {
 	@Column(name = "customer_slug", nullable = false)
 	private String customerSlug;
 
+    private String abc;
+
+    private String xyz;
+
 }
