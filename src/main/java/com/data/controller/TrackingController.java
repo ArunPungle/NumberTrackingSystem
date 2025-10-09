@@ -62,13 +62,7 @@ public class TrackingController {
 
         TrackingResponse response = new TrackingResponse(trackingNumber, createdAt);
         return ResponseEntity.ok(response);
-
-        @GetMapping("/user")
-        public String getUser(){
-            System.out.println("user detail api in feature");
-            return "user information";
-            System.out.print("changes");
-        }
+    //comment addded
 
     }
 }
