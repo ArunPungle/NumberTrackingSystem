@@ -65,6 +65,7 @@ public class TrackingController {
 
         @GetMapping("/user")
         public String getUser(){
+            System.out.println("user detail api in feature");
             return "user information";
         }
 
