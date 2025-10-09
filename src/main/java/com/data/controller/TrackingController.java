@@ -62,5 +62,11 @@ public class TrackingController {
 
         TrackingResponse response = new TrackingResponse(trackingNumber, createdAt);
         return ResponseEntity.ok(response);
+
+        @GetMapping("/user")
+        public String getUser(){
+            return "user details";
+        }
+        
     }
 }
